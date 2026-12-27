@@ -1,0 +1,8 @@
+# Local MCP config (contains API keys)
+.mcp.json
+
+# OS & Office lock files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

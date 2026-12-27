@@ -1,0 +1,23 @@
+$kind: http-request
+name: http://127.0.0.1:8000/register
+description: |-
+  Generated from cURL: curl -i -X POST http://127.0.0.1:8000/register \
+    -H "Accept: application/json" \
+    -c cookies.txt \
+    -d "name=Calon Siswa" \
+    -d "email=siswa@example.com" \
+    -d "password=password123" \
+    -d "password_confirmation=password123"
+url: "{{baseUrl}}/register"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    name: Calon Siswa
+    email: siswa@example.com
+    password: password123
+    password_confirmation: password123
+settings: {}
+order: 1000
